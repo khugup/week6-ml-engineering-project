@@ -1,0 +1,10 @@
+{
+    "selected_features": [
+        "Age",
+        "Fare",
+        "Pclass",
+        "Sex_male",
+        "FamilySize",
+        "IsAlone"
+    ]
+}
